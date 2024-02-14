@@ -7,3 +7,4 @@
 7. Points are awarded based on how fast you guessed correctly
 8. Players can customize the maximum song amount.
 9. Players can choose how long each song is played.
+10. Music will be played by default from the hosts device but if other users want to they can unmute the application which results in that their device would also play the music.
